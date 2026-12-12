@@ -1,0 +1,39 @@
+{
+  "name": "reproguard",
+  "version": "0.1.0",
+  "description": "构建产物不可复现性的差异归因器：把「两次构建不一样」归因到具体的构建因子（时间戳/属主/权限/顺序/路径前缀/内容）",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "bin": {
+    "reproguard": "bin/reproguard.mjs"
+  },
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-rules-sync.mjs",
+    "check:readme": "node scripts/check-readme-commands.mjs",
+    "stress": "node scripts/stress.mjs",
+    "fixtures": "node examples/make-fixtures.mjs"
+  },
+  "keywords": [
+    "reproducible-builds",
+    "tar",
+    "supply-chain",
+    "attribution",
+    "ci"
+  ]
+}
